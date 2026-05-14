@@ -228063,6 +228063,9 @@ type GetActionsConnectorTypesResponse struct {
 		// AllowMultipleSystemActions Indicates whether multiple instances of the same system action connector can be used in a single rule.
 		AllowMultipleSystemActions *bool `json:"allow_multiple_system_actions,omitempty"`
 
+		// Description Description of the connector type.
+		Description *string `json:"description,omitempty"`
+
 		// Enabled Indicates whether the connector is enabled.
 		Enabled bool `json:"enabled"`
 
@@ -228077,6 +228080,9 @@ type GetActionsConnectorTypesResponse struct {
 
 		// IsDeprecated Indicates whether the connector type is deprecated.
 		IsDeprecated bool `json:"is_deprecated"`
+
+		// IsExperimental Indicates whether the connector type is in technical preview.
+		IsExperimental *bool `json:"is_experimental,omitempty"`
 
 		// IsSystemActionType Indicates whether the action is a system action.
 		IsSystemActionType bool `json:"is_system_action_type"`
@@ -258888,6 +258894,9 @@ func ParseGetActionsConnectorTypesResponse(rsp *http.Response) (*GetActionsConne
 			// AllowMultipleSystemActions Indicates whether multiple instances of the same system action connector can be used in a single rule.
 			AllowMultipleSystemActions *bool `json:"allow_multiple_system_actions,omitempty"`
 
+			// Description Description of the connector type.
+			Description *string `json:"description,omitempty"`
+
 			// Enabled Indicates whether the connector is enabled.
 			Enabled bool `json:"enabled"`
 
@@ -258902,6 +258911,9 @@ func ParseGetActionsConnectorTypesResponse(rsp *http.Response) (*GetActionsConne
 
 			// IsDeprecated Indicates whether the connector type is deprecated.
 			IsDeprecated bool `json:"is_deprecated"`
+
+			// IsExperimental Indicates whether the connector type is in technical preview.
+			IsExperimental *bool `json:"is_experimental,omitempty"`
 
 			// IsSystemActionType Indicates whether the action is a system action.
 			IsSystemActionType bool `json:"is_system_action_type"`
